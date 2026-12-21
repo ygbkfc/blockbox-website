@@ -1,0 +1,14 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Microsoft YaHei',sans-serif;background:#f3efe4;color:#1d2419;line-height:1.7}
+header{background:#2e4a22;color:#fff;padding:14px 20px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;position:sticky;top:0}
+header b{font-size:20px}header a{color:#dff0d2;text-decoration:none}header a:hover{color:#fff}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px}
+.hero{text-align:center;padding:48px 20px 28px}.hero h1{font-size:42px;margin:8px}.hero p{font-size:18px;color:#445}
+.btn{display:inline-block;background:#4e9426;color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;margin:6px;font-weight:700}
+.btn.alt{background:#fff;color:#2e4a22;border:2px solid #4e9426}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 10px #0001}
+.card img,.shot{width:100%;border-radius:10px}
+footer{background:#222;color:#bbb;text-align:center;padding:26px;margin-top:40px;font-size:14px}
+.note{background:#fff3cd;border:1px solid #e6c65c;border-radius:10px;padding:14px}
+h2{margin-top:36px}
