@@ -43,3 +43,67 @@ body{animation:pagein .65s cubic-bezier(.22,1,.36,1) both}
 .btn:active{transform:scale(.96)}
 .reveal,.card,.step{animation:rise .8s cubic-bezier(.22,1,.36,1) both}
 @media(max-width:900px){.nav{inset:10px 10px auto}.navin{padding:8px 8px 8px 16px}.logo{font-size:17px}.nav .btn{padding:9px 16px}}
+
+/* 2026-12-22 去AI感: 克制字重/圆角/阴影, 薄导航, 全站背景图(手机也显示) */
+body{background:#0a0f14;font-weight:400}
+body:before{content:'';position:fixed;inset:0;z-index:-4;background:url(assets/bg.jpg) center/cover no-repeat}
+body:after{content:'';position:fixed;inset:0;z-index:-3;background:linear-gradient(180deg,rgba(8,12,16,.38),rgba(8,12,16,.68) 55%,rgba(8,12,16,.86))}
+.nav{inset:12px 16px auto;max-width:1240px;margin:0 auto;border-radius:16px;background:rgba(16,22,20,.55);border:1px solid rgba(255,255,255,.14);box-shadow:0 8px 28px rgba(0,0,0,.28);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%)}
+.nav:before{display:none}
+.navin{padding:8px 10px 8px 14px;gap:24px;min-height:56px}
+.logo{font-size:17px;font-weight:600;letter-spacing:0;white-space:nowrap;flex:none;gap:10px}
+.logo b{font-weight:600;color:#c9d6c2}
+.logo img{width:34px;height:34px;border-radius:8px;display:block;object-fit:cover}
+.links{background:none;border:0;padding:0;gap:2px}
+.links a{font-size:14.5px;padding:7px 13px;border-radius:9px;color:#d7e2d0;transition:background .2s,color .2s}
+.links a:hover{background:rgba(255,255,255,.10);transform:none;box-shadow:none}
+.btn{border-radius:10px;padding:11px 22px;font-weight:600;font-size:15px;white-space:nowrap;flex:none;background:#5da83a;box-shadow:none;transition:background .2s,transform .15s}
+.btn:hover{transform:none;background:#6cbb47}
+.btn:active{transform:scale(.98)}
+.nav .btn{padding:9px 18px;border-radius:10px;box-shadow:none}
+.hero{min-height:88vh;padding:140px 24px 80px}
+.hero:after{background:linear-gradient(90deg,rgba(5,10,8,.55),rgba(5,10,8,.22) 60%,rgba(5,10,8,.08)),linear-gradient(0deg,rgba(10,15,20,.82),transparent 40%)}
+.eyebrow{border-radius:8px;padding:5px 12px;font-weight:500;font-size:13px;background:rgba(10,18,12,.55);border-color:rgba(159,232,112,.35)}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:700;letter-spacing:-.02em;line-height:1.12;margin:22px 0 18px}
+.hero p{font-size:clamp(16px,2vw,19px);color:#e2ecdc}
+.stats{gap:12px;margin-top:36px}
+.stat{border-radius:12px;padding:14px 18px;min-width:150px;background:rgba(12,18,14,.55)}
+.stat b{font-size:21px;font-weight:600}
+.stat span{font-size:14px}
+section{padding:76px 24px}
+.kicker{font-weight:600;font-size:13px;letter-spacing:.12em}
+h2{font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.015em}
+.lead{font-size:17px}
+.card{border-radius:14px;padding:20px;background:rgba(17,24,19,.78);box-shadow:0 10px 30px rgba(0,0,0,.28);transition:border-color .25s,transform .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(0,0,0,.34)}
+.card img{border-radius:10px}
+.card:hover img{transform:none}
+.card h3{font-size:19px;font-weight:600}
+.tag{font-weight:600}
+.showcase img,.tut img{border-radius:14px;box-shadow:0 16px 44px rgba(0,0,0,.4)}
+.step{border-radius:14px;background:rgba(17,24,19,.78)}
+.step b{font-size:26px;font-weight:700}
+.note{border-radius:12px;background:rgba(42,35,13,.82)}
+.pagehero{padding:150px 24px 30px}
+.pagehero h1{font-size:clamp(38px,5.5vw,60px);font-weight:700;letter-spacing:-.02em}
+.pagehero p{font-size:17px}
+footer{background:rgba(6,9,8,.88)}
+body{animation:none}
+@media(max-width:900px){
+  body:before{background-image:url(assets/bg-mobile.jpg)}
+  body:after{background:linear-gradient(180deg,rgba(8,12,16,.30),rgba(8,12,16,.62) 60%,rgba(8,12,16,.86))}
+  .nav{inset:10px 12px auto;border-radius:14px}
+  .navin{padding:7px 8px 7px 12px;min-height:52px;gap:12px}
+  .logo{font-size:16px;gap:8px}
+  .logo img{width:32px;height:32px}
+  .nav .btn{padding:8px 15px;font-size:14px;margin:0}
+  .hero{min-height:86vh;padding:120px 20px 64px}
+  .hero video{display:none}
+  .hero .bgimg{display:block}
+  .hero:after{background:linear-gradient(180deg,rgba(5,10,8,.25),rgba(5,10,8,.48) 65%,rgba(10,15,20,.86))}
+  .hero h1{font-size:38px}
+  section{padding:56px 20px}
+  .pagehero{padding:126px 20px 24px}
+  .stat{min-width:calc(50% - 6px);flex:1}
+}
+@media(prefers-reduced-motion:reduce){.hero video{display:none}.hero .bgimg{display:block}}
