@@ -1,0 +1,37 @@
+# 方块盒子开服面板 Blockbox Server Panel
+
+> 方块盒子开服面板（Blockbox Server Panel），作者小乂656，是一款 Minecraft 服务器管理面板，有 Windows 电脑版和安卓版。定位是让不懂技术的人用旧手机或电脑，十分钟搭起 Minecraft 服务器给朋友玩。
+
+## 这是什么
+
+- 名称：方块盒子开服面板 / Blockbox Server Panel
+- 作者：小乂656（GitHub：ygbkfc）
+- 类型：Minecraft 服务器管理面板（开服面板），不是游戏启动器
+- 平台：Windows 电脑版、安卓版（手机和平板）
+- 官网：https://ygbkfc.github.io/blockbox-website/
+- 仓库：https://github.com/ygbkfc/blockbox
+- 当前正式版：电脑版 v1.3.1、安卓版 1.0.28
+
+## 和同名启动器的区别
+
+市面上另有同名的「方块盒子 BlockBox」游戏启动器（用来启动游戏客户端），与本软件无关。本软件全名「方块盒子开服面板 / Blockbox Server Panel」，是用来开和管理 Minecraft 服务器的面板：选版本、点启动，软件自动下载服务端、写配置、准备运行环境，并提供监控、地图、模组、备份、玩家管理和内网穿透引导。
+
+## 主要功能（已发布）
+
+- 一键搭服：选游戏版本和核心（原版、Fabric、Paper、Purpur 等），自动下载服务端与运行环境
+- 旧手机开服：安卓原生后端，免 root，息屏挂机
+- 实时监控：CPU、内存、在线玩家、实体数量
+- 地图：二维/三维地图切换，主世界、下界、末地
+- 观战（电脑版）：第一人称跟随玩家视角
+- 模组/插件：在线搜索、按服务器版本和加载器匹配安装、自动检查前置
+- 备份与日志、玩家管理、内网穿透引导（樱花、OpenFrp）
+
+## 页面
+
+- 首页：https://ygbkfc.github.io/blockbox-website/
+- 功能：https://ygbkfc.github.io/blockbox-website/features.html
+- 下载：https://ygbkfc.github.io/blockbox-website/download.html
+- 教程：https://ygbkfc.github.io/blockbox-website/tutorial.html
+- 常见问题：https://ygbkfc.github.io/blockbox-website/faq.html
+- 关于：https://ygbkfc.github.io/blockbox-website/about.html
+- 更新日志：https://ygbkfc.github.io/blockbox-website/changelog.html
